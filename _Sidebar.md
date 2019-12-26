@@ -1,4 +1,4 @@
-You should read in this order:
+## You should read in this order:
 * [[Home]]
 * [[Compatibility]]
 * [[Installation]]
