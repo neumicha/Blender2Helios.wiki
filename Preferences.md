@@ -7,7 +7,7 @@ Used as the name of your exported Helios scene
 * **Use materials**
 Whether you want to export the materials of you blender objects. If disabled (and next flag for own materials is also disabled) your objects will just show up black in Helios. However, this does not effect the xyz-data of your laserscans.
 * **Use own materials for classification**
-When enabled, all materials will be replaced depending on the collection each object belongs to. This allows to create laserscans/point clouds with semantic labels easily. Attention: You have to write a valid materials.lib manually. [[Use case: Semantic classification]] shows how to do this.
+When enabled, all materials will be replaced depending on the collection each object belongs to. This allows to create laserscans/point clouds with semantic labels easily. Attention: You have to write a valid materials.lib manually. [[Collections and Semantic Classification]] shows how to do this.
 * **Also write Helios survey file**
 Exporting also generates a survey file for Helios. The location of Blenders 3D cursor is used as location for the laser scanner (a default setup with Riegl VZ-400 is used). You may change the generated survey file depending on your use case later.
 * **Always override models**
